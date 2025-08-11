@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eclipse of Eternity</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: 'MedievalSharp' for titles and 'Alata' for body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&family=Alata&display=swap" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <style>
+        body {
+            font-family: 'Alata', sans-serif;
+            background-color: #0f0f1a; /* Deep space blue */
+            color: #dcdde1; /* Off-white text */
+        }
+        h1, h2, h3, .font-title {
+            font-family: 'MedievalSharp', cursive;
+        }
+        .hero-bg {
+            position: relative;
+            background-image: linear-gradient(rgba(15, 15, 26, 0.7), rgba(15, 15, 26, 1)), url('https://images.unsplash.com/photo-1534292198360-9b69a23970b4?q=80&w=1920&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            overflow: hidden;
+        }
+        .section-bg {
+            background-color: #1a1a2e;
+        }
+        .card-bg {
+            background-color: #2c2c54;
+            border: 1px solid #40407a;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-bg:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 30px rgba(129, 12, 168, 0.3);
+            border-color: #810ca8;
+        }
+        .btn-primary {
+            background: linear-gradient(45deg, #810ca8, #c10d9b);
+            color: white;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 15px rgba(129, 12, 168, 0.4);
+        }
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(193, 13, 155, 0.6);
+        }
+        .nav-link {
+            transition: color 0.3s;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+        }
+        .nav-link:hover {
+            color: #e056fd;
+        }
+        .divider {
+            height: 1px;
+            width: 80px;
+            background: linear-gradient(to right, transparent, #810ca8, transparent);
+            margin: 1.5rem auto;
+        }
+        /* Scroll fade-in animation */
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        #logo1{
+            float:right;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="bg-black bg-opacity-50 backdrop-blur-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-3xl font-bold font-title text-white">Eclipse Eterno</a>
+            <div class="hidden md:flex items-center space-x-8 text-lg">
+                <a href="#story" class="nav-link">La Profecía</a>
+                <a href="#events" class="nav-link">Mapas</a>
+                <a href="#characters" class="nav-link">Personajes</a>
+                <a href="#download" class="btn-primary font-bold py-2 px-5 rounded-full text-base">JUGAR AHORA</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-white focus:outline-none">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#story" class="block py-2 text-lg nav-link">La Profecía</a>
+            <a href="#events" class="block py-2 text-lg nav-link">Eventos</a>
+            <a href="#characters" class="block py-2 text-lg nav-link">Héroes</a>
+            <a href="#download" class="block mt-4 btn-primary font-bold py-3 rounded-full text-center">JUGAR AHORA</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-bg py-24 md:py-40 text-white">
+        <div class="container mx-auto text-center px-6 relative z-10">
+            <h1 class="text-5xl md:text-8xl font-bold leading-tight mb-4 drop-shadow-2xl">Eclipse of Eternity</h1>
+
+            <IMG SRC="d2fd7ea6-b475-4541-bcfd-b2f0fa5d49fd.jpeg" id="logo1" width="300px">
+             
+            
+                
+            <p class="text-xl md:text-2xl text-gray-300 mb-10 max-w-3xl mx-auto">Donde la oscuridad despierta, los héroes nacen.</p>
+           
+            <a href="#story" class="btn-primary font-bold py-4 px-10 rounded-full text-xl">
+                Descubre tu Destino
+            </a>
+        </div>
+    </section>
+
+    <main>
+        <!-- Story Section -->
+        <section id="story" class="py-20 section-bg fade-in-section">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-5xl font-bold text-white">La Profecía del Eclipse</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="flex flex-col lg:flex-row items-center gap-12">
+                    <div class="lg:w-1/2">
+                        <img  class="rounded-lg shadow-2xl w-full">
+                    </div>
+                    <div class="lg:w-1/2 text-lg leading-relaxed">
+                        <p class="mb-6">El mundo de Aethel duerme bajo la amenaza de una antigua profecía: cuando el sol y la luna se unan en un abrazo de oscuridad, el "Eclipse Eterno" liberará a los terrores atrapados entre los mundos. Ese día está cerca.</p>
+                        <p class="mb-6">Las bestias se vuelven más audaces, la magia se descontrola y una extraña melancolía se apodera de los corazones de la gente. Solo cinco almas, marcadas por el destino, portan la chispa necesaria para hacer frente a la marea de oscuridad.</p>
+                        <p>Desde un humilde pueblo hasta las cumbres de las montañas olvidadas, su viaje para desentrañar los misterios del eclipse y encontrar la forma de devolver la luz al sol ha comenzado.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- In-Game Events Section -->
+        <section id="events" class="py-20 fade-in-section">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-5xl font-bold text-white">Eventos Cósmicos</h2>
+                    <div class="divider"></div>
+                    <p class="text-lg max-w-3xl mx-auto text-gray-400">El mundo de Aethel es dinámico. Ciertos eventos celestiales alterarán el paisaje, la magia y los monstruos a los que te enfrentas.</p>
+                </div>
+                <div class="max-w-4xl mx-auto card-bg p-8 rounded-lg flex flex-col md:flex-row items-center gap-8">
+                >
+                    <div>
+                        <h3 class="text-3xl font-bold mb-3 font-title text-purple-300">El Eclipse eterno</h3>
+                        <p class="leading-relaxed">El evento principal del juego. Durante el eclipse, las barreras entre mundos se debilitan. Aparecerán enemigos espectrales más poderosos, se abrirán mazmorras ocultas y la magia de sombras y luz se verá enormemente potenciada. ¡Prepárate, porque la noche será tu mayor desafío y tu mejor oportunidad!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Characters Section -->
+        <section id="characters" class="py-20 section-bg fade-in-section">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12">
+                    <h2 class="text-5xl font-bold text-white">Los Hijos del Destino</h2>
+                    <div class="divider"></div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
+                    <!-- Olmedo -->
+                    <div class="card-bg p-6 rounded-lg text-center">
+                        
+                        <h3 class="text-2xl font-bold font-title">Olmedo</h3>
+                        <p class="text-purple-300 mb-3">El Guardián del Saber</p>
+                        <p class="text-sm">Un mago ermitaño que ha estudiado las estrellas y las profecías durante décadas. Aunque su cuerpo es frágil, su mente y su dominio de la magia arcana son un pilar para el grupo.</p>
+                    </div>
+                    <!-- Cardy -->
+                    <div class="card-bg p-6 rounded-lg text-center">
+                    
+                        <h3 class="text-2xl font-bold font-title">Cardy</h3>
+                        <p class="text-purple-300 mb-3">El Explorador Furtivo</p>
+                        <p class="text-sm">Un explorador criado en los bosques más profundos. Nadie conoce los secretos de la naturaleza como él. Es rápido, letal con su arco y desconfía de las grandes ciudades.</p>
+                    </div>
+                    <!-- Esdras -->
+                    <div class="card-bg p-6 rounded-lg text-center">
+                
+                        <h3 class="text-2xl font-bold font-title">Esdras</h3>
+                        <p class="text-purple-300 mb-3">El Muro de Voluntad</p>
+                        <p class="text-sm">Un ex-soldado que abandonó el ejército tras una batalla traumática. Su escudo no solo protege a sus amigos, sino también su corazón. Es el protector inquebrantable del grupo.</p>
+                    </div>
+                    <!-- Diego -->
+                    <div class="card-bg p-6 rounded-lg text-center">
+                        
+                        <h3 class="text-2xl font-bold font-title">Diego</h3>
+                        <p class="text-purple-300 mb-3">La Chispa de Esperanza</p>
+                        <p class="text-sm">Un joven de pueblo con un optimismo inagotable y un extraño don para la esgrima. Es el líder natural que une al grupo, capaz de inspirar valor en los momentos más oscuros.</p>
+                    </div>
+                    <!-- Santy -->
+                    <div class="card-bg p-6 rounded-lg text-center">
+                    
+                        <h3 class="text-2xl font-bold font-title">Santy</h3>
+                        <p class="text-purple-300 mb-3">El Corazón del Equipo</p>
+                        <p class="text-sm">El más joven del grupo, un aprendiz de sanador con un poder empático que le permite curar heridas y calmar espíritus. Ve lo bueno en todos, incluso en sus enemigos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Download Section -->
+        <section id="download" class="py-20 fade-in-section">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-5xl font-bold text-white mb-4">La Aventura te Llama</h2>
+                <p class="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">El juego está disponible para iOS. ¡Descárgalo gratis y enfréntate a la noche eterna!</p>
+                <a href="#" class="btn-primary text-white font-bold py-4 px-10 rounded-full text-xl inline-block">
+                    Descargar para iOS
+                </a>
+                <p class="mt-4 text-gray-500 text-sm">Versión 1.0 | Creado con RPG Maker</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-black py-8">
+        <div class="container mx-auto px-6 text-center text-gray-500">
+            <p>&copy; 2024 Eclipse Eterno. Un juego de rol creado con pasión.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Scroll-triggered fade-in animations
+        const sections = document.querySelectorAll('.fade-in-section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                }
+            });
+        }, {
+            threshold: 0.1
+        });
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
